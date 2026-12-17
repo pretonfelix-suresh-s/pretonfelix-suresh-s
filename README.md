@@ -19,8 +19,8 @@ Product professional with **10+ years** across enterprise digital operations, da
 
 | Repository | Category | Highlights |
 | :--- | :--- | :--- |
-| [**ACA Community Platform FSD**](https://github.com/pretonfelix/aca-community-platform-fsd) | Product Spec (FSD) | End-to-end Functional Specification covering 9 modules, 3 RBAC roles, auth flows, moderation, NVDA guide & WCAG 2.2 AA baseline |
-| [**Accessibility Learning Suite**](https://github.com/pretonfelix/accessibility-learning-suite) | Web Product Suite | Bundled IAAP CPACC Practice App, WCAG 2.2 Explorer (with Excel import), and Dual-Mode WCAG Mastery Assessment |
-| [**Playwright Field School**](https://github.com/pretonfelix/playwright-field-school) | DevTools / EdTech | 51-section self-study curriculum covering Playwright + Playwright MCP with 3 timed mock exams |
-| [**Kokk's Form Demo (Cross-Platform)**](https://github.com/pretonfelix/kokks-form-demo-cross-platform) | Web & Native Android | Dynamic conditional schema form builder built in responsive HTML/JS and native Kotlin / Jetpack Compose |
-| [**PDF Accessibility Scoping Guide**](https://github.com/pretonfelix/pdf-accessibility-scoping-guide) | Product Discovery | Enterprise PDF classification taxonomy (Tagged, AcroForm, XFA, OCR, PDF/UA, PDF/A) for accessibility scoping |
+| [**ACA Community Platform FSD**](https://github.com/pretonfelix-suresh-s/aca-community-platform-fsd) | Product Spec (FSD) | End-to-end Functional Specification covering 9 modules, 3 RBAC roles, auth flows, moderation, NVDA guide & WCAG 2.2 AA baseline |
+| [**Accessibility Learning Suite**](https://github.com/pretonfelix-suresh-s/accessibility-learning-suite) | Web Product Suite | Bundled IAAP CPACC Practice App, WCAG 2.2 Explorer (with Excel import), and Dual-Mode WCAG Mastery Assessment |
+| [**Playwright Field School**](https://github.com/pretonfelix-suresh-s/playwright-field-school) | DevTools / EdTech | 51-section self-study curriculum covering Playwright + Playwright MCP with 3 timed mock exams |
+| [**Kokk's Form Demo (Cross-Platform)**](https://github.com/pretonfelix-suresh-s/kokks-form-demo-cross-platform) | Web & Native Android | Dynamic conditional schema form builder built in responsive HTML/JS and native Kotlin / Jetpack Compose |
+| [**PDF Accessibility Scoping Guide**](https://github.com/pretonfelix-suresh-s/pdf-accessibility-scoping-guide) | Product Discovery | Enterprise PDF classification taxonomy (Tagged, AcroForm, XFA, OCR, PDF/UA, PDF/A) for accessibility scoping |
